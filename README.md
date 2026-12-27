@@ -1,0 +1,7 @@
+# Zippto Night Owl (India AI Open, Round 2, Data Analyst)
+- Report: [report.md](report.md) | Memo: [CFO_memo.md](CFO_memo.md) | Answers and SQL: [answers.md](answers.md)
+- Dashboard: add your Streamlit link here
+
+To reproduce: put the provided data files in `data/raw/`, then run
+`python clean.py && python run_sql.py && python experiment.py && python make_report.py`
+Dashboard: `streamlit run app.py`

@@ -1,0 +1,9 @@
+step,rows
+raw rows,340249
+UTC-stamped rows (legacy_pos) converted to IST,102224
+city spellings fixed,102359
+duplicate rows removed,3702
+test rows removed,900
+cancelled rows removed,8661
+refund rows moved to own table,10005
+clean delivered orders,316981
