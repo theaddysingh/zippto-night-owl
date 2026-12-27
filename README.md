@@ -4,4 +4,4 @@
 
 To reproduce: put the provided data files in `data/raw/`, then run
 `python clean.py && python run_sql.py && python experiment.py && python make_report.py`
-Dashboard: `streamlit run app.py`
+Dashboard: `https://zippto-night-owl-mwfksw8tiwyxrkujwd4bqf.streamlit.app/`
