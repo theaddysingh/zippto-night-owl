@@ -32,6 +32,9 @@ night 00-04      -1.77    -50.65     -52.14   -9.41
 
 **Night orders are not margin-positive** (-21.52). Before store cost they earn 48.71; store cost is about 70 per order.
 
+## M3. The 12 questions
+Answers and queries: [answers.md](answers.md)
+
 ## M4. Experiment: free delivery vs control
 Randomisation: split 21,098 / 20,902 (SRM p=0.34), city balance p=0.49, pre-launch orders and GMV not different. Welch tests, 95% CI, per user (per-order rows are user averages).
 ```
@@ -61,6 +64,17 @@ Weekly night orders per user (novelty check):
 6  2026-11-09   0.0819         0.0880    7.4668
 7  2026-11-16   0.0843         0.0842   -0.0289
 ```
+
+## M5. Dashboard
+Live link: https://zippto-night-owl-mwfksw8tiwyxrkujwd4bqf.streamlit.app/
+
+## M6. CFO memo
+[CFO_memo.md](CFO_memo.md)
+
+## M7. AI judgment
+- Where AI helped: I used Claude to write the cleaning code, SQL, experiment analysis, dashboard, report and memo.
+- How it was checked: the AI reran the pipeline in a fresh environment and got the same answer table. The live dashboard shows the same 316,981 delivered orders.
+- Where a simple approach goes wrong: removing only exact duplicate rows finds 1,133, but matching order_id and status finds 3,702.
 
 ## Bonus
 - Night users vs others, day orders per user: 3.45 vs 3.40 before launch, 3.44 vs 3.44 after. Night users do not order meaningfully more by day.
